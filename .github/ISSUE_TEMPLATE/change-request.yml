@@ -1,0 +1,40 @@
+name: Change request (RFC)
+description: Request a change to identities, permissions, security tooling or detection content
+title: "CHG-2026-NNN: <short summary>"
+labels: ["change", "status:requested"]
+body:
+  - type: dropdown
+    id: type
+    attributes: {label: Change type, options: [Standard, Normal, Emergency]}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What will change, description: "Systems, identities, roles, scope"}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Business or security reason, description: "Link the intel requirement (PIR) if detection work"}
+    validations: {required: true}
+  - type: dropdown
+    id: impact
+    attributes: {label: Impact, options: ["1 Low", "2 Medium", "3 High"]}
+    validations: {required: true}
+  - type: dropdown
+    id: likelihood
+    attributes: {label: Likelihood of problems, options: ["1 Low", "2 Medium", "3 High"]}
+    validations: {required: true}
+  - type: input
+    id: window
+    attributes: {label: Implementation window (UTC), placeholder: "2026-12-24 18:30 to 20:30"}
+    validations: {required: true}
+  - type: textarea
+    id: test
+    attributes: {label: Test and verification plan}
+    validations: {required: true}
+  - type: textarea
+    id: rollback
+    attributes: {label: Rollback plan}
+    validations: {required: true}
+  - type: input
+    id: case
+    attributes: {label: Linked Defender case or incident}

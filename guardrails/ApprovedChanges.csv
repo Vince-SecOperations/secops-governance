@@ -1,0 +1,3 @@
+ChangeId,TargetUPN,Role,WindowStartUtc,WindowEndUtc,Approver
+CHG-2026-001,redmond@cyoperations.onmicrosoft.com,User Administrator,2026-12-24T19:00:00Z,2026-12-24T21:00:00Z,Vincent Chinedu
+CHG-2026-001,redmond@cyoperations.onmicrosoft.com,Owner,2026-12-24T19:00:00Z,2026-12-24T21:00:00Z,Vincent Chinedu
