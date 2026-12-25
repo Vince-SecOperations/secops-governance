@@ -1,4 +1,4 @@
 ChangeId,TargetUPN,TargetObjectId,Role,WindowStartUtc,WindowEndUtc,Approver
 CHG-2026-001,redmond@cyoperations.onmicrosoft.com,<redmond-object-id>,User Administrator,2026-12-24T21:30:00Z,2026-12-24T23:30:00Z,Vincent Chinedu
 CHG-2026-001,redmond@cyoperations.onmicrosoft.com,<redmond-object-id>,Owner,2026-12-24T21:30:00Z,2026-12-24T23:30:00Z,Vincent Chinedu
-CHG-2026-003,,<redmond-object-id>,Virtual Machine Contributor,2026-12-26T18:30:00Z,2026-12-26T21:30:00Z,
+CHG-2026-003,<redmond-upn>,<redmond-object-id>,Virtual Machine Contributor,2026-12-26T18:30:00Z,2026-12-26T21:30:00Z,Vincent Chinedu (EX-002)
