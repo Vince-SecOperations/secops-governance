@@ -20,3 +20,4 @@
 |----|------|--------|----------------------|------------|---------|
 | EX-001 | PA-1 PIM | No Entra ID P2 in lab | Detections R1/R2 plus change reference check | Vincent Chinedu | 31 Mar 2027 |
 | EX-002 | PA-3 separate approver | Single-person lab | Post-implementation review on every ticket | Vincent Chinedu | 31 Mar 2027 |
+| EX-003 | PA-1 no standing Tier 0 | Lab admin account holds standing Owner and Global Administrator; no PIM licence; subscription ends in about 29 days | MFA on the account; weekly privileged access review; R1/R2 alerting from 28 Dec | Vincent Chinedu | 24 Jan 2027 |
