@@ -1,4 +1,4 @@
-# Change Management Procedure   v1.0 · Owner: Change Manager
+# Change Management Procedure   v1.1 · Owner: Change Manager
 
 ## Change types
 | Type | Meaning | Approval | Example |
@@ -18,12 +18,26 @@
 - Impact considers: privilege level touched, number of users, security tooling affected, reversibility.
 
 ## Lifecycle
-1. **Request (RFC):** GitHub issue from the "Change request" form. Gets an ID `CHG-YYYY-NNN`.
+1. **Request (RFC):** Jira ticket from the "Change request" form. Gets an ID `CHG-YYYY-NNN`, in the ticket title.
 2. **Assess:** type, risk score, test plan, rollback plan, window.
-3. **Approve:** label `approved` plus approver comment. Board column moves to *Scheduled*.
-4. **Implement:** only inside the window. Pull request links the issue (`Refs #n`).
+3. **Approve:** the named approver presses Approve in Jira, which records the name and time.
+4. **Implement:** only inside the window. Any pull request quotes the change ID (`CHG-YYYY-NNN`).
 5. **Verify:** test evidence attached (detection fired, negative test quiet).
 6. **Post-implementation review (PIR):** outcome, issues, lessons. Close with `successful`, `failed` or `rolled-back`.
+7. **Record:** copy the closed change to `change-records/CHG-YYYY-NNN.md` by pull request.
+
+## Where each record lives
+| Record | System | Purpose |
+|---|---|---|
+| Request, risk, approval, window | Jira | The one place a change is approved |
+| Code, rules and policy text | Git pull request | Review and version history |
+| Closed change record | Git, `change-records/` | Dated audit evidence |
+
+- A merged pull request is not a change approval.
+- The closed record states the change ID, type, risk score, approver, approval time, window, verification and PIR outcome.
+- This repository is public. Records never include the Jira address, account names, email addresses, tokens, or tenant and object IDs.
+- Applies from CHG-2027-003. CHG-2026-005, CHG-2027-001 and CHG-2027-002 finish as GitHub issues, where they were approved.
+- If Jira is unavailable, use the GitHub "Change request" form and note the reason in the record.
 
 ## Rules
 - No approved change, no implementation. Unapproved changes found by detections are raised as security incidents.
